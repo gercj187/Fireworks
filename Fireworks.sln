@@ -1,0 +1,28 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fireworks", "Fireworks\Fireworks.csproj", "{C416941A-FDA4-4ECE-BFAB-F871D79E84FE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fireworks.Multiplayer", "Fireworks.Multiplayer\Fireworks.Multiplayer.csproj", "{07EEB6B2-0281-4D5A-ADAA-267A86752502}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C416941A-FDA4-4ECE-BFAB-F871D79E84FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C416941A-FDA4-4ECE-BFAB-F871D79E84FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C416941A-FDA4-4ECE-BFAB-F871D79E84FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C416941A-FDA4-4ECE-BFAB-F871D79E84FE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{07EEB6B2-0281-4D5A-ADAA-267A86752502}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{07EEB6B2-0281-4D5A-ADAA-267A86752502}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{07EEB6B2-0281-4D5A-ADAA-267A86752502}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{07EEB6B2-0281-4D5A-ADAA-267A86752502}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,12 @@
+{
+	"Id": "Fireworks",
+	"Version": "1.00.00",
+	"DisplayName": "Fireworks",
+	"Author": "CJ187",
+	"AssemblyName": "Fireworks.dll",
+	"EntryMethod": "Fireworks.Main.Load",
+	"ManagerVersion": "0.27.2",
+	"LoadAfter": [ "Multiplayer" ],
+	"HomePage": "https://github.com/gercj187/Fireworks/blob/main/repository.json",
+	"Repository": "https://github.com/gercj187/Fireworks/blob/main/repository.json"
+}
