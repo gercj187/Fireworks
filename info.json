@@ -8,5 +8,5 @@
 	"ManagerVersion": "0.27.2",
 	"LoadAfter": [ "Multiplayer" ],
 	"HomePage": "https://www.nexusmods.com/derailvalley/mods/1890",
-	"Repository": "https://github.com/gercj187/Fireworks/blob/main/repository.json"
+	"Repository": "https://raw.githubusercontent.com/gercj187/Fireworks/refs/heads/main/repository.json"
 }
